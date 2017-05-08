@@ -1,4 +1,4 @@
-![](http://collabnix.com/)# Welcome to Collabnix
+# Welcome to Collabnix
 
 ## LinuxKit/Moby
 
