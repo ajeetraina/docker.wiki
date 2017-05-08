@@ -1,1 +1,1 @@
-![Dockercon EU 2017](https://twitter.com/dockercon)
+[Dockercon EU 2017](https://twitter.com/dockercon)
